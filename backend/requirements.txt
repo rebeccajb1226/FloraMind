@@ -1,0 +1,13 @@
+# FloraMind Backend Dependencies — All Open Source
+fastapi==0.110.0          # MIT License
+uvicorn==0.29.0           # BSD License
+pydantic==2.6.4           # MIT License
+speechbrain==1.0.0        # Apache 2.0 — speech emotion analysis
+torch==2.2.2              # BSD License — required by SpeechBrain
+torchaudio==2.2.2         # BSD License
+ollama==0.1.8             # MIT License — local LLaMA 3 integration
+python-multipart==0.0.9   # Apache 2.0 — file uploads
+sqlalchemy==2.0.29        # MIT License — database ORM
+aiosqlite==0.20.0         # MIT License — async SQLite
+httpx==0.27.0             # BSD License
+python-dotenv==1.0.1      # BSD License
