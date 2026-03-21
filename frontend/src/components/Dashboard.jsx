@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 
+import { useEffect, useState } from "react";
 
 const PHASE_DATA = {
   menstrual: { emoji: "🌙", label: "Rest Phase", color: "#fce4ec", textColor: "#880e4f",

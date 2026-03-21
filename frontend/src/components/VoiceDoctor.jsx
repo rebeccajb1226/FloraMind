@@ -52,6 +52,7 @@ const CRISIS_TRIGGERS = ["not okay", "can't do this", "want to disappear", "end 
 
 export default function VoiceDoctor({ conversation, setConversation, currentPhase }) {
   const [inputMode, setInputMode] = useState("voice");
+  const [selectedModel, setSelectedModel] = useState("llama");
   const [listening, setListening] = useState(false);
   const [transcript, setTranscript] = useState("");
   const [loading, setLoading] = useState(false);
@@ -130,7 +131,7 @@ export default function VoiceDoctor({ conversation, setConversation, currentPhas
       const res = await fetch(PROXY, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ system: SYSTEM_PROMPT, messages, max_tokens: 350 }),
+        body: JSON.stringify({ system: SYSTEM_PROMPT, messages, max_tokens: 350, model: selectedModel }),
       });
       if (!res.ok) throw new Error(res.status);
       const data = await res.json();
@@ -188,6 +189,26 @@ export default function VoiceDoctor({ conversation, setConversation, currentPhas
               background: inputMode === mode ? "white" : "transparent",
               color: inputMode === mode ? "#c2185b" : "#9e9e9e" }}>
             {mode === "voice" ? "🎙️ Voice — Aura speaks back" : "💬 Text — Aura types back"}
+          </button>
+        ))}
+      </div>
+
+
+      {/* Model selector */}
+      <div style={{ display: "flex", gap: "6px", marginBottom: "8px", flexWrap: "wrap" }}>
+        {[
+          { key: "llama", label: "LLaMA 3.3", desc: "Warm & recommended" },
+          { key: "mixtral", label: "Mixtral", desc: "Analytical" },
+          { key: "gemma", label: "Gemma 2", desc: "Lightweight" },
+        ].map(m => (
+          <button key={m.key} onClick={() => setSelectedModel(m.key)}
+            style={{ flex: 1, padding: "7px 6px", borderRadius: "8px", cursor: "pointer",
+              border: selectedModel === m.key ? "2px solid #c2185b" : "1px solid #f0e4f0",
+              background: selectedModel === m.key ? "#fce4ec" : "white",
+              fontSize: "11px", fontWeight: 600,
+              color: selectedModel === m.key ? "#c2185b" : "#9e9e9e" }}>
+            <div>{m.label}</div>
+            <div style={{ fontWeight: 400, fontSize: "10px" }}>{m.desc}</div>
           </button>
         ))}
       </div>

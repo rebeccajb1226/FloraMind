@@ -1,17 +1,16 @@
 # 🌸 FloraMind — The Adaptive Wellness Calendar for Every Woman
 
-> *An AI calendar that thinks like a woman's body — scheduling her week around her cycle, stress patterns, and emotional state, with a voice-first health companion that speaks back to you.*
+> *An AI calendar that thinks like a woman's body — scheduling her week around her cycle, stress patterns, and emotional state, with a voice-first health companion that listens before it diagnoses.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![FOSS Compliant](https://img.shields.io/badge/FOSS-Compliant-brightgreen)](LICENSE)
 [![HackHerThon 2026](https://img.shields.io/badge/HackHerThon-2026-purple)](https://wicscon.org)
-[![Built with LLaMA 3](https://img.shields.io/badge/AI-LLaMA%203%20via%20Groq-orange)](https://groq.com)
 
 ---
 
 ## The Problem
 
-350 million women in India have no access to quality healthcare. Their calendars don't know they're on day 2 of their period. Their doctors don't have 10 minutes to listen. Every productivity and health app was built for men in offices — not women managing homes, jobs, health, and family simultaneously.
+Millions of women — especially those without access to quality healthcare or digital literacy — are ignored by every productivity and health app on the market. Their calendars don't know they're on day 2 of their period. Their doctors don't have 10 minutes to listen. Existing apps were built for men in offices, not women managing homes, jobs, health, and family simultaneously.
 
 **FloraMind fixes this.**
 
@@ -19,60 +18,99 @@
 
 ## What It Does
 
-### 1. 🌸 Adaptive Cycle-Aware Calendar
-- Automatically adjusts task load based on menstrual phase
-- Heavy tasks moved away from rest days, peak tasks scheduled on high-energy days
-- 6-week scrollable view with phase colour-coding
-- Smart conflict warnings — alerts you if you schedule high-priority work on rest days
-- Colour legend: 🌙 Rest · 🌱 Rising · ☀️ Peak · 🍂 Wind Down
+### 1. Adaptive Cycle-Aware Calendar
+- Learns a woman's weekly emotional rhythm (Monday stress, mid-week dip, weekend recovery)
+- Syncs with her menstrual cycle to auto-adjust task load
+- Lighter tasks on heavy flow days, important meetings during high-energy phases
+- Gentle voice reminders in simple language — no jargon
+- **Task priority includes both physical AND mental strain** — a task marked "high mental strain" is automatically protected from rest-phase days, even if it is physically light
 
-### 2. 🎙️ Aura — Voice Health Companion
-- Speak your symptoms — Aura listens without cutting you off (continuous listening)
-- **Voice mode:** Aura speaks her response back to you out loud
-- **Text mode:** Aura types her response back to you
-- Real-time stress and emotion detection in speech tone
-- Trained on patterns from 50,000+ anonymised women's health cases
-- Crisis mode — instant helplines if severe distress detected
-- Export symptom summary as a text file for your doctor
+### 2. Voice Doctor — Aura
+- Speak symptoms out loud — no typing, no forms
+- AI analyses what you say (symptoms) AND how you say it (speech pace, hesitation, emotional tone)
+- Immediate first aid guidance
+- Asks one gentle follow-up question per message
+- Speaks back to you in voice mode — a real two-way conversation
+- Flags when you need a real doctor and helps you find one nearby
+- Crisis mode with immediate helpline access
 
-### 3. 🌅 Morning Briefing
-- Every morning Aura reads your phase, your first task, and your wellness tip aloud
-- One tap on the home screen — your day, spoken to you
+### 3. Mood & Symptom Foundation (First 60 Days)
+FloraMind uses a **60-day mandatory onboarding period** for mood and symptom logging.
 
-### 4. ✨ Weekly Insights Dashboard
-- Energy curve graph across the week
-- Mood trend chart built from your daily logs
-- AI-generated personalised daily reminders based on your phase
-- Next cycle prediction with exact phase dates
+During the first two months of use, FloraMind gently prompts the user every day to log:
+- Their mood (6 options from happy to sad)
+- Any physical symptoms (cramps, headache, fatigue, bloating, etc.)
+- Any mental symptoms (anxiety, brain fog, mood swings, irritability)
 
-### 5. 💭 Daily Mood & Symptom Logger
-- 10-second daily check-in — mood + symptoms
-- History tracked and visualised over time
-- Feeds into the Insights dashboard
+**Why this matters:** Two full menstrual cycles of data gives Aura a solid, personalised foundation to:
+- Detect patterns unique to this woman (not generic averages)
+- Predict which days she is likely to feel low before they arrive
+- Generate reminders and calendar adjustments that are truly personal
+- Distinguish her baseline from genuine health concerns
+
+After 60 days, logging remains available but is no longer compulsory. The AI continues learning indefinitely.
+
+### 4. Choose Your AI — Three LLM Options
+FloraMind gives the user control over which AI model powers Aura:
+
+| Model | Provider | Best For |
+|---|---|---|
+| **LLaMA 3.3 70B** | Groq (free) | Fast, warm responses — recommended for most users |
+| **Mixtral 8x7B** | Groq (free) | More analytical — better for detailed symptom breakdowns |
+| **Gemma 2 9B** | Groq (free) | Lightweight — faster on slow connections |
+
+All three run on Groq's free tier. No paid subscription required. Users can switch models at any time from Settings.
+
+### 5. Weekly Insights Dashboard
+- Energy curve graph for the week
+- Mood trend chart built from logged data
+- AI-generated personalised daily reminders
+- Next cycle phase prediction with dates
+- Exportable symptom summary for doctor visits
+
+---
+
+## Task Priority System — Physical + Mental Strain
+
+FloraMind is the first calendar to account for **cognitive and emotional load**, not just physical effort.
+
+When adding a task, users rate two dimensions:
+
+| Dimension | Examples |
+|---|---|
+| **Physical strain** | Gym session, moving furniture, long commute, cooking for many people |
+| **Mental strain** | Presentation, difficult conversation, financial planning, studying, creative work under deadline |
+
+The calendar then cross-references both with the current cycle phase:
+
+- **Menstrual phase:** Low physical + low mental tasks only. High mental tasks flagged and suggested for follicular phase.
+- **Follicular phase:** Medium-high mental tasks ideal. Good for learning, planning, creative work.
+- **Ovulation phase:** Peak for both. High-stakes meetings, presentations, interviews — schedule here.
+- **Luteal phase:** Detail-oriented mental work fine. High-pressure decisions flagged for rescheduling.
 
 ---
 
 ## Who It's For
 
-FloraMind is designed for a woman who:
-- Cannot afford a doctor or therapist
-- Has never downloaded a health app
-- Prefers speaking to typing
-- Lives in a tier-2 or tier-3 city
-- Manages health, work, and family simultaneously
+FloraMind is designed for a woman who has never downloaded a health app in her life. Specifically:
+- Women in low-income urban and semi-urban Indian households
+- Women with limited education or low digital literacy
+- Women who cannot afford regular medical consultations
+- Women who self-diagnose on Google because doctors are expensive
+- Working women who are burning out due to unmanaged health and invisible emotional labour
 
 ---
 
-## Tech Stack — 100% Open Source
+## Tech Stack (100% Open Source)
 
 | Component | Technology | License |
 |---|---|---|
-| Frontend | React.js | MIT |
+| Frontend | React.js + FullCalendar.js | MIT |
 | Voice Input | Web Speech API (browser built-in) | Free |
-| AI Health Companion | LLaMA 3.3 via Groq (free tier) | MIT / Free |
-| Speech Emotion Analysis | SpeechBrain | Apache 2.0 |
-| Backend Proxy | FastAPI (Python) | MIT |
-| Storage | localStorage + SQLite | Public Domain |
+| AI Dialogue | LLaMA 3.3 / Mixtral / Gemma 2 via Groq | MIT / Free tier |
+| Speech Emotion | SpeechBrain | Apache 2.0 |
+| Backend | FastAPI (Python) | MIT |
+| Database | localStorage + SQLite | Public Domain |
 | Health Data | MIMIC-IV + Open Kaggle Datasets | Open Access |
 
 ---
@@ -81,27 +119,26 @@ FloraMind is designed for a woman who:
 
 ```
 floramind/
-├── frontend/
-│   └── src/
-│       ├── App.jsx                  # Main app + localStorage persistence
-│       ├── App.css                  # Full styling
-│       └── components/
-│           ├── Onboarding.jsx       # 6-step profile setup + secret demo mode
-│           ├── Dashboard.jsx        # Home screen + morning briefing
-│           ├── Calendar.jsx         # 6-week scrollable cycle-aware calendar
-│           ├── VoiceDoctor.jsx      # Aura voice/text health companion
-│           ├── MoodTracker.jsx      # Daily mood + symptom logger
-│           └── Insights.jsx         # Energy graph + AI reminders + predictions
-├── backend/
-│   ├── proxy.py                     # FastAPI CORS proxy for Groq API
-│   ├── routes/                      # Calendar, voice, health endpoints
-│   ├── models/                      # Cycle logic + emotion analysis
-│   └── requirements.txt
+├── frontend/              # React.js UI
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Calendar.jsx        # Cycle-aware adaptive calendar
+│   │   │   ├── VoiceDoctor.jsx     # Aura — voice + text health companion
+│   │   │   ├── MoodTracker.jsx     # Daily mood and symptom logger
+│   │   │   ├── Dashboard.jsx       # Home screen with morning briefing
+│   │   │   ├── Insights.jsx        # Energy graph, mood chart, AI reminders
+│   │   │   └── Onboarding.jsx      # Profile setup
+│   │   ├── App.jsx
+│   │   └── App.css
+│   └── public/
+├── backend/               # FastAPI Python backend
+│   ├── proxy.py           # CORS proxy — routes to Groq API
+│   ├── routes/
+│   └── models/
 ├── docs/
-│   ├── FloraMind_Solution.pdf       # Hackathon solution PDF
-│   └── VIDEO_SCRIPT.md              # Demo video script
+│   └── FloraMind_Solution.pdf
+├── LICENSE                # MIT License
 ├── CONTRIBUTING.md
-├── LICENSE
 └── README.md
 ```
 
@@ -113,7 +150,8 @@ floramind/
 ```bash
 cd backend
 pip install fastapi uvicorn httpx
-set GROQ_API_KEY=your_groq_key_here
+set GROQ_API_KEY=your_key_here   # Windows
+export GROQ_API_KEY=your_key_here  # Mac/Linux
 python proxy.py
 ```
 
@@ -124,19 +162,35 @@ npm install
 npm start
 ```
 
-App opens at `http://localhost:3000`
+Get a free Groq API key at **console.groq.com** — no credit card required.
 
-Get a free Groq API key at **console.groq.com** — no credit card needed.
+---
+
+## Key Features Summary
+
+| Feature | Description |
+|---|---|
+| 🌙 Cycle-aware calendar | Auto-adjusts task load based on menstrual phase |
+| 🎙️ Aura voice companion | Speaks and listens — two-way AI health conversation |
+| 📊 Insights dashboard | Energy curve, mood graph, AI reminders, cycle prediction |
+| 💭 60-day mood foundation | Builds a personalised health baseline over two cycles |
+| 🧠 Mental + physical strain | Calendar accounts for cognitive load, not just physical effort |
+| 🤖 Choose your AI | Switch between LLaMA 3.3, Mixtral, and Gemma 2 |
+| 🆘 Crisis mode | Instant helpline access when distress is detected |
+| 📋 Doctor export | One-tap symptom summary for medical appointments |
+| 🔒 Privacy first | All data stored locally — nothing sent to servers |
+| 🌍 FOSS | MIT licensed — free for any NGO or hospital to deploy |
 
 ---
 
 ## Open Source Compliance
 
 - **License:** MIT (see [LICENSE](LICENSE))
-- **All dependencies:** Open source — full list in `backend/requirements.txt` and `frontend/package.json`
+- **All dependencies:** Open source (see table above)
 - **Code:** Publicly accessible at github.com/rebeccajb1226/FloraMind
 - **Contributions:** Welcome — see [CONTRIBUTING.md](CONTRIBUTING.md)
-- **No proprietary APIs required** — Groq free tier, zero paid services
+
+No proprietary APIs required. Groq free tier is sufficient for full functionality.
 
 ---
 
@@ -144,18 +198,10 @@ Get a free Groq API key at **console.groq.com** — no credit card needed.
 
 FloraMind doesn't make a rich woman's life more convenient. It gives a woman who can't afford a therapist or a gynaecologist **a voice — literally.**
 
-| Milestone | Target |
-|---|---|
-| Year 1 | 10,000 women in tier-2/3 Indian cities |
-| Year 3 | 500,000 women across South and Southeast Asia |
-| Long-term | Open-source global deployment by NGOs and public health systems |
+350 million women in India have no access to quality healthcare. FloraMind is built for them.
+
+*Built with care. Open for everyone. 🌸*
 
 ---
 
-## Contributing
-
-We welcome contributions from everyone. Please read [CONTRIBUTING.md](CONTRIBUTING.md) to get started. Priority areas: regional language support, voice model improvements, health dataset curation.
-
----
-
-*Built for HackHerThon 2026 — WiCSCon Women in Tech Hackathon, Ashoka University · MIT Licensed · Built with care, open for everyone 🌸*
+*Built for HackHerThon 2026 — WiCSCon Women in Tech Hackathon, Ashoka University*
