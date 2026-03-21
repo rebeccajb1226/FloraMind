@@ -1,4 +1,4 @@
-# 🌸 FloraMind — The Adaptive Wellness Calendar for Every Woman
+# 🌸 FloraMind — The Adaptive Wellness Companion for Every Woman
 
 > *An AI calendar that thinks like a woman's body — scheduling her week around her cycle, stress patterns, and emotional state, with a voice-first health companion that listens before it diagnoses.*
 
